@@ -1,11 +1,11 @@
-🛒 E-commerce - Fundamentos de
+E-commerce - Fundamentos de
 Sistemas
 Este proyecto consiste en una plataforma de comercio electrónico orientada al aprendizaje y
 simulación de los fundamentos de sistemas distribuidos, gestión de inventarios en tiempo real y
 transacciones en línea seguras. La arquitectura está diseñada para ser escalable, modular y
 fácil de mantener.
 
-🚀 Características Principales
+Características Principales
 ● Autenticación Segura: Registro e inicio de sesión de usuarios con contraseñas
 encriptadas.
 ● Gestión de Catálogo: Visualización dinámica de productos categorizados con buscador
@@ -33,14 +33,14 @@ Base de Datos MySQL, PostgreSQL (Relacional) o
 MongoDB (NoSQL)
 Despliegue AWS (EC2), Git y GitHub
 
-📦 Requisitos Previos
+Requisitos Previos
 Antes de comenzar con la instalación local o en la instancia de AWS, asegúrate de tener
 instalado:
 ● Git
 ● Node.js (versión LTS) o el entorno correspondiente a tu backend
 ● Gestor de bases de datos de tu elección
 
-⚙️ Instalación y Uso Local
+Instalación y Uso Local
 Sigue estos sencillos pasos para levantar el entorno de desarrollo en tu computadora:
 1. Clonar el repositorio:
 git clone
@@ -55,7 +55,7 @@ existe) y añade las credenciales de tu base de datos y puertos.
 5. Iniciar la aplicación:
 npm start
 
-🌐 Despliegue en AWS (EC2)
+Despliegue en AWS (EC2)
 Si estás ejecutando este código en un servidor en la nube, recuerda mantener buenas prácticas
 de infraestructura:
 ● Configurar correctamente los Security Groups de tu instancia de AWS para permitir
@@ -66,6 +66,6 @@ plano sin interrupciones.
 ● No subir las variables de entorno o archivos .env al repositorio público; configúralos
 directamente en la instancia de AWS.
 
-📝 Licencia
+Licencia
 Este proyecto está bajo la Licencia MIT. Para más detalles, consulta el archivo LICENSE si está
 disponible en el repositorio.
